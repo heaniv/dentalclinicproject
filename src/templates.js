@@ -15,7 +15,7 @@ export const escapeHtml = (value = "") =>
   );
 
 export function renderBrand() {
-  return `<a class="brand" href="#top" aria-label="Дентал — на головну">
+  return `<a class="brand" href="#top" data-action="home" aria-label="Дентал — на головну">
     <span class="brand-icon">${icon("activity", 19)}</span>
     <span>dent<span class="brand-blue">al</span><small>КЛІНІКА ЗДОРОВОЇ УСМІШКИ</small></span>
   </a>`;
@@ -24,10 +24,14 @@ export function renderBrand() {
 export function renderHeader(role) {
   return `<div class="topbar">
     ${renderBrand()}
-    <nav aria-label="Головна навігація">
-      <a href="#services">Послуги</a><a href="#team">Наша команда</a>
-      <a href="#about">Про клініку</a><a href="#contacts">Контакти</a>
-    </nav>
+    ${
+      role === "site"
+        ? `<nav aria-label="Головна навігація">
+          <a href="#services">Послуги</a><a href="#team">Наша команда</a>
+          <a href="#about">Про клініку</a><a href="#contacts">Контакти</a>
+        </nav>`
+        : `<nav aria-label="Навігація кабінету"><button class="site-return" type="button" data-action="home">${icon("arrowLeft", 17)} Повернутися на сайт</button></nav>`
+    }
     <div class="header-actions">
       <button class="portal-link" type="button" data-action="portal">${icon("user", 18)} Кабінет</button>
       <button class="btn primary small" type="button" data-action="book">Записатися ${icon("arrowRight", 17)}</button>

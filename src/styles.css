@@ -2069,6 +2069,18 @@ td {
 footer[hidden] {
   display: none;
 }
+.site-return {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  background: transparent;
+  color: #397bbf;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
 .footer-inner {
   max-width: 1180px;
   margin: auto;

@@ -62,6 +62,12 @@ const booking = createBookingController(dialog, createAppointment);
 header.addEventListener("click", (event) => {
   const action = event.target.closest("[data-action]")?.dataset.action;
   if (action === "book") booking.open();
+  if (action === "home") {
+    event.preventDefault();
+    state.role = "site";
+    render();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
   if (action === "portal") {
     state.role = "patient";
     render();
