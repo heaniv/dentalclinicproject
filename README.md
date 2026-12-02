@@ -1,6 +1,6 @@
 # Dental Clinic
 
-Responsive Ukrainian dental clinic website and appointment workflow prototype.
+Responsive Ukrainian dental clinic website and appointment workflow prototype, built with semantic HTML, CSS, and native JavaScript modules.
 
 ## Run locally
 
@@ -16,6 +16,18 @@ npm run dev
 - Admin, clinician, and patient dashboard views, with a calendar, appointment table, filters, and summary cards.
 - Appointment requests persist in this browser's `localStorage` for demonstration.
 - Use the role selector in the header to preview each dashboard.
+
+## Frontend structure
+
+- `index.html` defines the page landmarks and booking dialog.
+- `src/data.js` contains demo service, clinician, and appointment data.
+- `src/icons.js` renders the inline SVG icon set.
+- `src/templates.js` contains markup templates for the public site and dashboards.
+- `src/booking.js` owns the multi-step booking dialog and form validation.
+- `src/main.js` coordinates state, rendering, event delegation, and browser persistence.
+- `src/styles.css` contains responsive layout and component styles.
+
+Run `npm run format` to format HTML, CSS, and JavaScript with Prettier.
 
 ## Production requirements
 
