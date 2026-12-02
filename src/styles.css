@@ -618,21 +618,20 @@ h2 em {
   margin-bottom: 13px;
 }
 footer {
-  max-width: 1180px;
-  margin: auto;
-  padding: 48px 30px 40px;
-  display: grid;
-  grid-template-columns: 2fr 1fr 1.2fr 1fr;
-  gap: 30px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  display: block;
+  background: #fff;
   color: #687b8d;
   font-size: 11px;
 }
-footer > div {
+.footer-inner > div {
   display: flex;
   flex-direction: column;
   gap: 11px;
 }
-footer b {
+.footer-inner b {
   color: #294762;
   font-size: 11px;
   margin-bottom: 5px;
@@ -1650,11 +1649,6 @@ th:first-child {
   }
   .cta-band h2 {
     font-size: 22px;
-  }
-  footer {
-    padding: 35px 20px;
-    grid-template-columns: 1fr 1fr;
-    gap: 25px;
   }
   .copyright {
     padding: 15px 20px;
